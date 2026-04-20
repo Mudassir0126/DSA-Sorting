@@ -24,6 +24,12 @@ export default function Home() {
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
+                href="/arrays"
+                className="rounded-full border border-slate-900/10 bg-white px-6 py-3 text-sm font-semibold text-slate-700 transition hover:-translate-y-0.5 hover:bg-slate-50"
+              >
+                Learn Arrays
+              </Link>
+              <Link
                 href="/selection-sort"
                 className="rounded-full bg-slate-900 px-6 py-3 text-sm font-semibold text-paper transition hover:-translate-y-0.5"
               >
@@ -52,6 +58,32 @@ export default function Home() {
       </section>
 
       <section className="mt-8 grid gap-6 lg:grid-cols-2">
+        <article className="algorithm-panel grain rounded-[2rem] border border-slate-900/10 bg-white/70 p-6 shadow-soft backdrop-blur">
+          <div className="mb-4 inline-flex rounded-full border border-slate-900/10 bg-slate-900 px-3 py-1 text-xs font-semibold uppercase tracking-[0.24em] text-paper">
+            Foundation 00
+          </div>
+          <h3 className="text-2xl font-black tracking-tight text-ink">Arrays</h3>
+          <p className="mt-3 max-w-xl text-sm leading-7 text-slate-700">
+            Build the mental model behind indexing, element access, updates, and why some insertions or deletions take longer than others.
+          </p>
+          <div className="mt-5 flex flex-wrap gap-2">
+            {["Indexed access", "Ordered values", "Foundation for sorting"].map((trait) => (
+              <span
+                key={trait}
+                className="rounded-full border border-slate-900/10 bg-slate-50 px-3 py-1 text-xs font-medium text-slate-700"
+              >
+                {trait}
+              </span>
+            ))}
+          </div>
+          <Link
+            href="/arrays"
+            className="mt-6 inline-flex rounded-full border border-slate-900/10 bg-white px-5 py-3 text-sm font-semibold text-slate-700 transition hover:-translate-y-0.5 hover:bg-slate-50"
+          >
+            Open lesson
+          </Link>
+        </article>
+
         {sortingLessons.map((lesson) => (
           <SortLessonCard key={lesson.title} {...lesson} />
         ))}

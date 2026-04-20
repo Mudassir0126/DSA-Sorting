@@ -20,6 +20,12 @@ export function SiteHeader() {
           Selection Sort
         </Link>
         <Link
+          href="/arrays"
+          className="rounded-full border border-slate-900/10 bg-white px-4 py-2 transition hover:-translate-y-0.5 hover:bg-slate-50"
+        >
+          Arrays
+        </Link>
+        <Link
           href="/bubble-sort"
           className="rounded-full border border-slate-900/10 bg-white px-4 py-2 transition hover:-translate-y-0.5 hover:bg-slate-50"
         >
